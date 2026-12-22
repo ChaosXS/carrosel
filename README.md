@@ -16,4 +16,7 @@ Abra `index.html` com conexão às dependências externas. Os estilos estão em 
 
 Demonstração educacional; não é um serviço de compra real. Use somente dados fictícios.
 
-Projeto de estudo. A execução ainda não foi validada nesta revisão.
+Projeto de estudo.
+
+## Revisão local — 22/12/2026
+Caminhos de scripts reparados. Carrossel e máscara retestados no Chromium; sem envio de dados reais.
